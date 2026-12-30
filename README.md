@@ -19,7 +19,7 @@ Le fil rouge est l'équation `∑ ẑᵢ = 0` — la somme des directions de cen
 | Arrondi gaussien | `αₖ = (8π/9)(1 − 1/k)` | Théorème 2.1 de Khot–Naor |
 | Max-Cut & hyperplan GW | `α_GW ≈ 0.878` | Goemans–Williamson |
 | Borne de Grothendieck | `K_G ∈ [1.676, 1.782]` | Formes quadratiques, SDP |
-| Graphes de Ramanujan | `|λ| ≤ 2√(d−1)` | Expansion, NP-difficulté |
+| Graphes de Ramanujan | `\|λ\| ≤ 2√(d−1)` | Expansion, NP-difficulté |
 
 ## Publications / PDF
 
