@@ -34,8 +34,6 @@ Les versions compilées de la conjecture sont disponibles à la racine du dépô
 | `propeller_ramanujan_lombard_avec_lagrangien_renforcee_fr.pdf` | FR | Version renforcée : garantie `max{α_d, 1/2 + δ_d}` |
 | `propeller_ramanujan_lombard_with_lagrangian_reinforced_en.pdf` | EN | Strengthened version: guarantee `max{α_d, 1/2 + δ_d}` |
 
-Chaque PDF est auto-suffisant et correspond au source LaTeX généré par les scripts `conjecture_*.py` (voir section *Reproduire* ci-dessous).
-
 ## Contexte scientifique
 
 Le résultat central qui motive cette exploration est le **Gaussian propeller bound** :
