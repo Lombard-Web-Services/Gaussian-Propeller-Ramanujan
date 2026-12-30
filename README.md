@@ -83,7 +83,7 @@ Exploration plus technique : tentatives de garantie `α` sur Max-Cut via des con
 
 **Non prouvé par ce projet** : aucune des visualisations ne constitue une preuve. Les scènes « Max-Cut » illustrent des concepts ; elles ne remplacent pas une analyse rigoureuse. Les tentatives de garantie `α` via Allen–Cahn sont des explorations, pas des théorèmes.
 
-**La question ouverte** : peut-on *voir* une amélioration de garantie sur Max-Cut en utilisant la géométrie du propeller ? La réponse actuelle est : non, pas dans ce projet. La géométrie aide à *comprendre* pourquoi `9/(8π)` est une limite naturelle, pas à la contourner.
+**La question ouverte** : peut-on *voir* une amélioration de garantie sur Max-Cut en utilisant la géométrie du propeller ? La réponse actuelle est : non, pas dans ce projet. La géométrie aide à *comprendre* pourquoi `9/(8π)` est une limite naturelle, mais elle ne fournit pas, en l'état, de mécanisme permettant de dépasser cette borne.
 
 ## Basé sur
 
