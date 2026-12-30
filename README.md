@@ -21,6 +21,21 @@ Le fil rouge est l'équation `∑ ẑᵢ = 0` — la somme des directions de cen
 | Borne de Grothendieck | `K_G ∈ [1.676, 1.782]` | Formes quadratiques, SDP |
 | Graphes de Ramanujan | `|λ| ≤ 2√(d−1)` | Expansion, NP-difficulté |
 
+## Publications / PDF
+
+Les versions compilées de la conjecture sont disponibles à la racine du dépôt :
+
+| Fichier | Langue | Contenu |
+|---------|--------|---------|
+| `Conjecture_propeller_ramanujan_lombard.pdf` | FR | Version initiale (sans section Lagrangien) |
+| `Conjecture_propeller_ramanujan_lombard_en.pdf` | EN | Version initiale (sans section Lagrangien) |
+| `propeller_ramanujan_lombard_avec_Lagrangien_fr.pdf` | FR | Avec section *Formulation variationnelle et Lagrangien d'équilibre* |
+| `propeller_ramanujan_lombard_with_Lagrangian_en.pdf` | EN | With *Variational formulation and equilibrium Lagrangian* |
+| `propeller_ramanujan_lombard_avec_lagrangien_renforcee_fr.pdf` | FR | Version renforcée : garantie `max{α_d, 1/2 + δ_d}` |
+| `propeller_ramanujan_lombard_with_lagrangian_reinforced_en.pdf` | EN | Strengthened version: guarantee `max{α_d, 1/2 + δ_d}` |
+
+Chaque PDF est auto-suffisant et correspond au source LaTeX généré par les scripts `conjecture_*.py` (voir section *Reproduire* ci-dessous).
+
 ## Contexte scientifique
 
 Le résultat central qui motive cette exploration est le **Gaussian propeller bound** :
