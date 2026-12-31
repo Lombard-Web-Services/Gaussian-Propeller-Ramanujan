@@ -33,6 +33,8 @@ Les versions compilées de la conjecture sont disponibles à la racine du dépô
 | `propeller_ramanujan_lombard_with_Lagrangian_en.pdf` | EN | With *Variational formulation and equilibrium Lagrangian* |
 | `propeller_ramanujan_lombard_avec_lagrangien_renforcee_fr.pdf` | FR | Version renforcée : garantie `max{α_d, 1/2 + δ_d}` |
 | `propeller_ramanujan_lombard_with_lagrangian_reinforced_en.pdf` | EN | Strengthened version: guarantee `max{α_d, 1/2 + δ_d}` |
+| **`propeller_ramanujan_lombard_fr_v3.pdf`** | **FR** | **Version v3 : conjecture renforcée par fraction de gain spectral `β_d`, borne `OPT ≤ \|E\|/2 + O(n√(d−1))`, Remarque 4 corrigée (`β=1` = Max-Cut exact), critère falsifiable (`M=1000`, z-score > 2, `m₀=-1/3`)** |
+| **`propeller_ramanujan_lombard_en_v3.pdf`** | **EN** | **Version v3 (EN) : identique à la v3 FR, avec auteur nominatif Thibaut Lombard / Lombard Web Services / `contact@lombard-web-services.com`** |
 
 ## Contexte scientifique
 
@@ -83,7 +85,7 @@ Exploration plus technique : tentatives de garantie `α` sur Max-Cut via des con
 
 **Non prouvé par ce projet** : aucune des visualisations ne constitue une preuve. Les scènes « Max-Cut » illustrent des concepts ; elles ne remplacent pas une analyse rigoureuse. Les tentatives de garantie `α` via Allen–Cahn sont des explorations, pas des théorèmes.
 
-**La question ouverte** : peut-on *voir* une amélioration de garantie sur Max-Cut en utilisant la géométrie du propeller ? La réponse actuelle est : non, pas dans ce projet. La géométrie aide à *comprendre* pourquoi `9/(8π)` est une limite naturelle, mais elle ne fournit pas, en l'état, de mécanisme permettant de dépasser cette borne.
+**La question ouverte** : peut-on *voir* une amélioration de garantie sur Max-Cut en utilisant la géométrie du propeller ? La réponse actuelle est : non, pas dans ce projet. La géométrie éclaire pourquoi `9/(8π)` est une limite naturelle ; elle ne fournit pas, en l'état, de mécanisme permettant de dépasser cette borne.
 
 ## Basé sur
 
